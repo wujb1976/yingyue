@@ -1,4 +1,8 @@
 🎧音乐直播,#genre#
+清晨音乐台[0*0],http://live.xmcdn.com:80/live/1011/64.m3u8
+老歌音乐台[0*0],http://live.xmcdn.com:80/live/2628/64.m3u8
+音乐台[0*0],http://live.xmcdn.com:80/live/1427/64.m3u8
+怀集音乐台[0*0],http://live.xmcdn.com:80/live/966/64.m3u8
 阿七点歌台,http://live.nctv.top/douyu1.php?id=3186217
 音悦喵点歌台,http://live.nctv.top/douyu1.php?id=3870925
 音乐台长,http://live.nctv.top/douyu1.php?id=9629943
